@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.button {
+    --glow-color: #f4d35e;
+    --glow-spread-color: rgba(255, 184, 108, 0.7);
+    --enhanced-glow-color: #ffe8a3;
+    --btn-color: #4b2e2e;
+
+    border: .25em solid var(--glow-color);
+    padding: 1em 3em;
+    color: var(--glow-color);
+    font-size: 15px;
+    font-weight: bold;
+    background-color: var(--btn-color);
+    border-radius: 1em;
+    outline: none;
+    box-shadow: 0 0 1em .25em var(--glow-color),
+        0 0 4em 1em var(--glow-spread-color),
+        inset 0 0 .75em .25em var(--glow-color);
+    text-shadow: 0 0 .5em var(--glow-color);
+    position: relative;
+    transition: all 0.3s;
+}
+
+button::after {
+    pointer-events: none;
+    content: "";
+    position: absolute;
+    top: 120%;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: var(--glow-spread-color);
+    filter: blur(2em);
+    opacity: .7;
+    transform: perspective(1.5em) rotateX(35deg) scale(1, .6);
+}
+
+button:hover {
+    color: var(--btn-color);
+    background-color: var(--glow-color);
+    box-shadow: 0 0 1em .25em var(--glow-color),
+        0 0 4em 2em var(--glow-spread-color),
+        inset 0 0 .75em .25em var(--glow-color);
+}
+
+button:active {
+    box-shadow: 0 0 0.6em .25em var(--glow-color),
+        0 0 2.5em 2em var(--glow-spread-color),
+        inset 0 0 .5em .25em var(--glow-color);
+}
+
+.bg {
+    background-image: url("https://res.cloudinary.com/dyyp9nzim/image/upload/v1757258138/file_0000000031f0622fb5c07d5d810857a7_tf2aor.png");
+    height: 100vh;
+    background-size: cover;
+}
+
+.fh {
+    color: white;
+    font-family: 'Merriweather', serif;
+    font-size: 3rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.fp {
+    font-family: 'Lora', serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    font-style: italic;
+    color: #f1f1f1;
+}
+
+.img {
+    height: 30vh;
+}
+
+.back {
+    background-image: url("https://tamil.wiki/images/1/13/Ponniyinselvan0.jpg");
+    height: 100vh;
+    background-size: cover;
+}
+
+.al {
+    text-align: center;
+}
+
+.head {
+    text-align: center;
+    width: 350px;
+    color: white;
+    font-size: 20px;
+}
+
+.but {
+    height: 30px;
+}
+
+.ta1 {
+    text-align: center;
+}
+
+.ta {
+    padding: 10px;
+}
+
+.ta2 {
+    margin: 20px;
+}
+
+.wc {
+    color: white;
+}
+
+.but {
+    text-align: center;
+    height: 30px;
+    width: 65px;
+    border-bottom-right-radius: 8px;
+    border-bottom-left-radius: 8px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    background-color: red;
+}
+
+.al {
+    height: 80vh;
+}
+
+
+
+.bac {
+    background-color: black;
+    height: 460vh;
+}
+
+.bac1 {
+    background-color: black;
+    height: 170vh;
+    background-size: cover;
+}
+
+.con {
+    background-color: pink;
+    height: 50vh;
+    padding: 10px;
+    margin: 15px;
+}
+
+.mar {
+    font-size: 30px;
+    color: red;
+}
